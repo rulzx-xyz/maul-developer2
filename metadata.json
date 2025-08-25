@@ -1,0 +1,5 @@
+{
+  "name": "System Breach Alert",
+  "description": "An interactive, retro-terminal themed web application simulating a critical system breach alert, challenging the user to enter a decryption PIN under pressure.",
+  "requestFramePermissions": []
+}
